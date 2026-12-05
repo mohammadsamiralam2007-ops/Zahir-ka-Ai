@@ -1,0 +1,6 @@
+{
+  "name": "Lumen AI",
+  "description": "Full-stack multilingual AI chat assistant with streaming responses, voice call mode, multimodal file analysis, and live web search.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
